@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="mk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Meta Tags -->
+    <title>Пијана Вишна - Бар | Најдобрата вишновка во Скопје</title>
+    <meta name="description" content="Елегантен бар во срцето на Скопје. Дегустирајте ја најдобрата вишновка, уживајте во музиката и уникатната атмосфера. Резервирајте маса веднаш." />
+    <meta name="keywords" content="пијана вишна, бар скопје, вишновка, ликер, ноќен живот, pijana visna, bar skopje" />
+    <meta name="author" content="Пијана Вишна" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pijanavisna.mk/" />
+    <meta property="og:title" content="Пијана Вишна - Бар | Најдобрата вишновка во Скопје" />
+    <meta property="og:description" content="Елегантен бар во срцето на Скопје. Дегустирајте ја најдобрата вишновка и уживајте во уникатната атмосфера." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://pijanavisna.mk/" />
+    <meta property="twitter:title" content="Пијана Вишна - Бар | Најдобрата вишновка во Скопје" />
+    <meta property="twitter:description" content="Елегантен бар во срцето на Скопје. Дегустирајте ја најдобрата вишновка и уживајте во уникатната атмосфера." />
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cherry: {
+                black: '#1a0505',
+                900: '#2b0a0a',
+                800: '#4a0404',
+                main: '#9e0e24',
+                bright: '#d6001c', // The vibrant red from the original brand
+                light: '#fce7e7',
+              },
+              gold: {
+                500: '#c5a059',
+                600: '#b08d45',
+              }
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sc: ['"Playfair Display SC"', 'serif'],
+              sans: ['"Lato"', 'sans-serif'],
+            },
+            backgroundImage: {
+              'pattern': "url('https://www.transparenttextures.com/patterns/dark-leather.png')",
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #1a0505;
+        color: #fce7e7;
+      }
+      .glass-panel {
+        background: rgba(26, 5, 5, 0.85);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(158, 14, 36, 0.3);
+      }
+      /* Custom selection color */
+      ::selection {
+        background: #d6001c;
+        color: white;
+      }
+
+      /* Scroll Reveal Animation Styles */
+      .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: all 1s cubic-bezier(0.5, 0, 0, 1);
+      }
+      
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Staggered Delays */
+      .delay-100 { transition-delay: 0.1s; }
+      .delay-200 { transition-delay: 0.2s; }
+      .delay-300 { transition-delay: 0.3s; }
+      .delay-400 { transition-delay: 0.4s; }
+      .delay-500 { transition-delay: 0.5s; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.33.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
